@@ -1,0 +1,22 @@
+{
+  "index_patterns": ["auth-logs-*"],
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 0
+    },
+    "mappings": {
+      "properties": {
+        "@timestamp": { "type": "date" },
+        "source_ip": { "type": "ip" },
+        "username": { "type": "keyword" },
+        "server_host": { "type": "keyword" },
+        "auth_status": { "type": "keyword" },
+        "event_outcome": { "type": "keyword" },
+        "source_port": { "type": "integer" },
+        "process_pid": { "type": "integer" },
+        "message": { "type": "text" }
+      }
+    }
+  }
+}
