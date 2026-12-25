@@ -1,0 +1,560 @@
+2026-12-24T10:44:48Z bastion-01 sshd[19803]: Accepted password for analyst from 172.16.0.12 port 39655 ssh2
+2026-12-24T10:49:45Z auth-server-01 sshd[30524]: Accepted password for analyst from 10.0.1.15 port 55357 ssh2
+2026-12-24T10:51:39Z bastion-01 sshd[51536]: Accepted password for analyst from 10.0.1.22 port 37054 ssh2
+2026-12-24T10:55:14Z app-server-02 sshd[27667]: Failed password for devops from 172.16.0.12 port 54161 ssh2
+2026-12-24T11:01:36Z app-server-01 sshd[60678]: Accepted password for analyst from 10.0.1.22 port 52638 ssh2
+2026-12-24T11:18:16Z app-server-01 sshd[35879]: Accepted password for deploy from 192.168.1.40 port 50844 ssh2
+2026-12-24T11:19:20Z bastion-01 sshd[37261]: Accepted password for ops from 192.168.1.40 port 51905 ssh2
+2026-12-24T11:26:27Z app-server-01 sshd[61889]: Failed password for devops from 192.168.1.40 port 44662 ssh2
+2026-12-24T11:33:34Z bastion-01 sshd[31343]: Accepted password for ops from 172.16.0.12 port 54837 ssh2
+2026-12-24T11:38:03Z app-server-02 sshd[49271]: Failed password for invalid user ubuntu from 45.155.205.99 port 43653 ssh2
+2026-12-24T11:40:14Z app-server-02 sshd[1973]: Failed password for root from 91.240.118.172 port 44506 ssh2
+2026-12-24T11:45:53Z app-server-01 sshd[3979]: Failed password for invalid user oracle from 45.155.205.99 port 53787 ssh2
+2026-12-24T11:46:36Z auth-server-01 sshd[56768]: Accepted password for devops from 192.168.1.40 port 43418 ssh2
+2026-12-24T11:51:56Z app-server-02 sshd[56618]: Accepted password for ops from 10.0.1.15 port 52676 ssh2
+2026-12-24T11:54:17Z auth-server-01 sshd[41299]: Failed password for devops from 10.0.1.22 port 57870 ssh2
+2026-12-24T11:56:48Z bastion-01 sshd[48995]: Accepted password for analyst from 192.168.1.40 port 37074 ssh2
+2026-12-24T12:03:54Z app-server-02 sshd[19750]: Failed password for invalid user ubuntu from 91.240.118.172 port 44465 ssh2
+2026-12-24T12:06:04Z app-server-01 sshd[25165]: Accepted password for deploy from 172.16.0.12 port 60021 ssh2
+2026-12-24T12:10:18Z app-server-01 sshd[13331]: Failed password for invalid user postgres from 45.155.205.99 port 59134 ssh2
+2026-12-24T12:10:59Z auth-server-01 sshd[49138]: Accepted password for deploy from 10.0.1.15 port 43329 ssh2
+2026-12-24T12:15:48Z bastion-01 sshd[63607]: Accepted password for ops from 192.168.1.40 port 56168 ssh2
+2026-12-24T12:19:15Z bastion-01 sshd[49804]: Accepted password for ops from 172.16.0.12 port 48266 ssh2
+2026-12-24T12:20:33Z auth-server-01 sshd[29767]: Accepted password for deploy from 10.0.1.22 port 40446 ssh2
+2026-12-24T12:20:46Z bastion-01 sshd[36783]: Failed password for invalid user test from 198.51.100.77 port 43861 ssh2
+2026-12-24T12:20:52Z auth-server-01 sshd[1110]: Failed password for invalid user ubuntu from 45.155.205.99 port 49804 ssh2
+2026-12-24T12:23:07Z app-server-02 sshd[26903]: Accepted password for devops from 192.168.1.40 port 52406 ssh2
+2026-12-24T12:26:50Z app-server-01 sshd[11016]: Accepted password for ops from 10.0.1.15 port 53328 ssh2
+2026-12-24T12:30:12Z app-server-01 sshd[19438]: Accepted password for ops from 192.168.1.40 port 48984 ssh2
+2026-12-24T12:37:54Z auth-server-01 sshd[58286]: Accepted password for deploy from 10.0.1.15 port 44931 ssh2
+2026-12-24T12:38:35Z app-server-01 sshd[28086]: Accepted password for deploy from 10.0.1.22 port 43591 ssh2
+2026-12-24T12:44:58Z app-server-01 sshd[34954]: Accepted password for devops from 192.168.1.40 port 37782 ssh2
+2026-12-24T12:46:06Z app-server-02 sshd[54857]: Failed password for admin from 185.220.101.45 port 33819 ssh2
+2026-12-24T12:50:27Z app-server-02 sshd[58541]: Failed password for root from 198.51.100.77 port 51359 ssh2
+2026-12-24T12:59:58Z app-server-02 sshd[34992]: Accepted password for ops from 172.16.0.12 port 39562 ssh2
+2026-12-24T13:01:07Z app-server-01 sshd[55833]: Accepted password for deploy from 10.0.1.22 port 49146 ssh2
+2026-12-24T13:03:47Z bastion-01 sshd[2378]: Accepted password for devops from 10.0.1.15 port 52045 ssh2
+2026-12-24T13:04:13Z auth-server-01 sshd[27712]: Accepted password for ops from 10.0.1.15 port 43610 ssh2
+2026-12-24T13:10:54Z app-server-01 sshd[39924]: Accepted password for deploy from 10.0.1.22 port 33868 ssh2
+2026-12-24T13:15:34Z bastion-01 sshd[24012]: Accepted password for analyst from 10.0.1.15 port 53788 ssh2
+2026-12-24T13:15:51Z app-server-01 sshd[44336]: Failed password for deploy from 10.0.1.22 port 40235 ssh2
+2026-12-24T13:15:55Z app-server-02 sshd[49560]: Failed password for invalid user postgres from 45.155.205.99 port 53515 ssh2
+2026-12-24T13:19:00Z app-server-01 sshd[16003]: Failed password for devops from 10.0.1.15 port 34976 ssh2
+2026-12-24T13:21:22Z auth-server-01 sshd[57476]: Accepted password for deploy from 172.16.0.12 port 57083 ssh2
+2026-12-24T13:22:23Z app-server-01 sshd[31034]: Failed password for devops from 10.0.1.15 port 53122 ssh2
+2026-12-24T13:34:00Z bastion-01 sshd[38732]: Accepted password for ops from 192.168.1.40 port 46834 ssh2
+2026-12-24T13:36:03Z bastion-01 sshd[55355]: Accepted password for analyst from 10.0.1.22 port 53367 ssh2
+2026-12-24T13:56:26Z auth-server-01 sshd[56344]: Accepted password for ops from 10.0.1.15 port 36236 ssh2
+2026-12-24T14:01:21Z auth-server-01 sshd[7451]: Accepted password for deploy from 172.16.0.12 port 57683 ssh2
+2026-12-24T14:02:34Z auth-server-01 sshd[53998]: Accepted password for ops from 172.16.0.12 port 34591 ssh2
+2026-12-24T14:04:10Z app-server-02 sshd[43054]: Accepted password for deploy from 10.0.1.15 port 53722 ssh2
+2026-12-24T14:04:16Z app-server-02 sshd[54523]: Failed password for deploy from 172.16.0.12 port 47550 ssh2
+2026-12-24T14:11:38Z bastion-01 sshd[28968]: Accepted password for analyst from 10.0.1.22 port 43008 ssh2
+2026-12-24T14:12:17Z app-server-02 sshd[10215]: Accepted password for devops from 10.0.1.15 port 48413 ssh2
+2026-12-24T14:14:19Z app-server-02 sshd[16792]: Accepted password for analyst from 192.168.1.40 port 39057 ssh2
+2026-12-24T14:15:24Z app-server-01 sshd[20019]: Failed password for ubuntu from 45.155.205.99 port 45355 ssh2
+2026-12-24T14:16:14Z app-server-02 sshd[59147]: Accepted password for ops from 192.168.1.40 port 50382 ssh2
+2026-12-24T14:27:49Z app-server-01 sshd[39698]: Accepted password for deploy from 10.0.1.22 port 46593 ssh2
+2026-12-24T14:28:01Z app-server-01 sshd[38621]: Accepted password for ops from 192.168.1.40 port 42085 ssh2
+2026-12-24T14:30:12Z app-server-02 sshd[18332]: Failed password for invalid user ubuntu from 45.155.205.99 port 36550 ssh2
+2026-12-24T14:40:03Z auth-server-01 sshd[58158]: Failed password for invalid user ubuntu from 198.51.100.77 port 34036 ssh2
+2026-12-24T14:40:19Z bastion-01 sshd[56402]: Accepted password for analyst from 10.0.1.22 port 50995 ssh2
+2026-12-24T14:40:36Z app-server-02 sshd[31898]: Accepted password for analyst from 10.0.1.22 port 33588 ssh2
+2026-12-24T14:42:31Z app-server-02 sshd[16889]: Accepted password for devops from 10.0.1.22 port 34431 ssh2
+2026-12-24T14:54:38Z app-server-02 sshd[43443]: Failed password for deploy from 10.0.1.15 port 37650 ssh2
+2026-12-24T14:55:30Z auth-server-01 sshd[64104]: Accepted password for devops from 172.16.0.12 port 35235 ssh2
+2026-12-24T14:55:31Z auth-server-01 sshd[2366]: Accepted password for ops from 192.168.1.40 port 43410 ssh2
+2026-12-24T14:55:53Z bastion-01 sshd[12702]: Failed password for invalid user oracle from 185.220.101.45 port 51792 ssh2
+2026-12-24T14:58:47Z app-server-02 sshd[3971]: Accepted password for ops from 10.0.1.15 port 33987 ssh2
+2026-12-24T15:00:31Z app-server-02 sshd[33661]: Accepted password for analyst from 172.16.0.12 port 56249 ssh2
+2026-12-24T15:03:04Z app-server-02 sshd[36209]: Accepted password for devops from 10.0.1.15 port 45647 ssh2
+2026-12-24T15:08:21Z app-server-01 sshd[23754]: Accepted password for analyst from 10.0.1.15 port 50224 ssh2
+2026-12-24T15:19:35Z bastion-01 sshd[41915]: Accepted password for analyst from 172.16.0.12 port 53512 ssh2
+2026-12-24T15:19:40Z app-server-01 sshd[16466]: Accepted password for analyst from 172.16.0.12 port 58278 ssh2
+2026-12-24T15:24:59Z app-server-01 sshd[26814]: Failed password for invalid user admin from 91.240.118.172 port 44996 ssh2
+2026-12-24T15:35:12Z auth-server-01 sshd[44750]: Failed password for oracle from 198.51.100.77 port 50172 ssh2
+2026-12-24T15:47:06Z auth-server-01 sshd[30399]: Accepted password for deploy from 10.0.1.15 port 52931 ssh2
+2026-12-24T15:47:17Z app-server-02 sshd[52797]: Accepted password for analyst from 172.16.0.12 port 48956 ssh2
+2026-12-24T15:50:08Z auth-server-01 sshd[13025]: Accepted password for deploy from 172.16.0.12 port 41895 ssh2
+2026-12-24T15:56:33Z app-server-02 sshd[31221]: Accepted password for analyst from 10.0.1.15 port 53670 ssh2
+2026-12-24T15:56:52Z app-server-02 sshd[28103]: Accepted password for devops from 172.16.0.12 port 42614 ssh2
+2026-12-24T15:57:33Z bastion-01 sshd[29130]: Accepted password for devops from 172.16.0.12 port 32819 ssh2
+2026-12-24T15:59:15Z auth-server-01 sshd[60948]: Accepted password for ops from 10.0.1.22 port 34656 ssh2
+2026-12-24T16:05:48Z app-server-01 sshd[4028]: Failed password for invalid user postgres from 185.220.101.45 port 40791 ssh2
+2026-12-24T16:06:17Z app-server-01 sshd[59501]: Failed password for devops from 172.16.0.12 port 57375 ssh2
+2026-12-24T16:08:31Z auth-server-01 sshd[36296]: Accepted password for ops from 172.16.0.12 port 48638 ssh2
+2026-12-24T16:09:53Z bastion-01 sshd[25671]: Failed password for ubuntu from 45.155.205.99 port 38793 ssh2
+2026-12-24T16:13:41Z auth-server-01 sshd[5475]: Accepted password for analyst from 192.168.1.40 port 48133 ssh2
+2026-12-24T16:16:51Z app-server-02 sshd[22618]: Accepted password for devops from 172.16.0.12 port 40305 ssh2
+2026-12-24T16:18:33Z auth-server-01 sshd[50003]: Accepted password for ops from 10.0.1.22 port 52616 ssh2
+2026-12-24T16:22:23Z app-server-01 sshd[20385]: Failed password for invalid user test from 185.220.101.45 port 60438 ssh2
+2026-12-24T16:23:47Z app-server-02 sshd[50442]: Accepted password for deploy from 192.168.1.40 port 53013 ssh2
+2026-12-24T16:28:31Z auth-server-01 sshd[55640]: Accepted password for deploy from 192.168.1.40 port 50568 ssh2
+2026-12-24T16:29:25Z auth-server-01 sshd[1212]: Failed password for oracle from 45.155.205.99 port 56429 ssh2
+2026-12-24T16:43:21Z bastion-01 sshd[56999]: Accepted password for devops from 172.16.0.12 port 49818 ssh2
+2026-12-24T16:43:22Z bastion-01 sshd[60903]: Failed password for analyst from 192.168.1.40 port 59791 ssh2
+2026-12-24T16:43:34Z auth-server-01 sshd[1141]: Accepted password for ops from 192.168.1.40 port 45561 ssh2
+2026-12-24T16:46:22Z bastion-01 sshd[39996]: Failed password for deploy from 172.16.0.12 port 57309 ssh2
+2026-12-24T16:47:13Z auth-server-01 sshd[32826]: Accepted password for ops from 10.0.1.15 port 48541 ssh2
+2026-12-24T16:47:20Z bastion-01 sshd[60206]: Accepted password for deploy from 192.168.1.40 port 33716 ssh2
+2026-12-24T16:51:25Z bastion-01 sshd[12092]: Accepted password for ops from 10.0.1.22 port 37354 ssh2
+2026-12-24T16:55:15Z app-server-02 sshd[6175]: Failed password for postgres from 45.155.205.99 port 52739 ssh2
+2026-12-24T17:04:33Z bastion-01 sshd[4434]: Accepted password for deploy from 10.0.1.15 port 36921 ssh2
+2026-12-24T17:08:08Z auth-server-01 sshd[4291]: Accepted password for deploy from 172.16.0.12 port 51033 ssh2
+2026-12-24T17:08:41Z bastion-01 sshd[41364]: Failed password for postgres from 198.51.100.77 port 59251 ssh2
+2026-12-24T17:22:06Z app-server-02 sshd[5135]: Failed password for invalid user admin from 91.240.118.172 port 56231 ssh2
+2026-12-24T17:26:39Z app-server-01 sshd[17546]: Accepted password for deploy from 172.16.0.12 port 48422 ssh2
+2026-12-24T17:30:40Z app-server-01 sshd[49274]: Failed password for admin from 45.155.205.99 port 43814 ssh2
+2026-12-24T17:32:01Z auth-server-01 sshd[46355]: Accepted password for analyst from 10.0.1.15 port 49070 ssh2
+2026-12-24T17:33:06Z app-server-01 sshd[35307]: Accepted password for deploy from 172.16.0.12 port 44584 ssh2
+2026-12-24T17:47:58Z bastion-01 sshd[15908]: Accepted password for deploy from 10.0.1.22 port 44593 ssh2
+2026-12-24T17:57:10Z app-server-01 sshd[39803]: Failed password for test from 91.240.118.172 port 55398 ssh2
+2026-12-24T17:59:06Z auth-server-01 sshd[56924]: Accepted password for ops from 192.168.1.40 port 48601 ssh2
+2026-12-24T17:59:25Z app-server-01 sshd[41719]: Accepted password for ops from 10.0.1.15 port 37761 ssh2
+2026-12-24T17:59:39Z app-server-01 sshd[21682]: Accepted password for ops from 192.168.1.40 port 42928 ssh2
+2026-12-24T18:07:39Z bastion-01 sshd[21507]: Accepted password for devops from 10.0.1.22 port 46331 ssh2
+2026-12-24T18:15:45Z auth-server-01 sshd[26524]: Accepted password for deploy from 172.16.0.12 port 57992 ssh2
+2026-12-24T18:24:02Z bastion-01 sshd[14342]: Accepted password for analyst from 172.16.0.12 port 55295 ssh2
+2026-12-24T18:25:21Z app-server-02 sshd[51080]: Accepted password for deploy from 10.0.1.15 port 41140 ssh2
+2026-12-24T18:31:49Z bastion-01 sshd[63106]: Accepted password for devops from 10.0.1.22 port 57873 ssh2
+2026-12-24T18:32:39Z bastion-01 sshd[46480]: Accepted password for devops from 10.0.1.15 port 48863 ssh2
+2026-12-24T18:34:16Z bastion-01 sshd[7698]: Accepted password for analyst from 192.168.1.40 port 35807 ssh2
+2026-12-24T18:36:36Z auth-server-01 sshd[19120]: Accepted password for analyst from 10.0.1.15 port 56511 ssh2
+2026-12-24T18:41:43Z auth-server-01 sshd[25458]: Accepted password for ops from 172.16.0.12 port 34748 ssh2
+2026-12-24T18:53:44Z app-server-01 sshd[52198]: Accepted password for deploy from 10.0.1.22 port 54124 ssh2
+2026-12-24T18:56:27Z bastion-01 sshd[63094]: Failed password for devops from 192.168.1.40 port 49771 ssh2
+2026-12-24T19:01:06Z app-server-02 sshd[2550]: Accepted password for analyst from 192.168.1.40 port 54395 ssh2
+2026-12-24T19:04:00Z app-server-01 sshd[51119]: Failed password for postgres from 45.155.205.99 port 54797 ssh2
+2026-12-24T19:05:37Z app-server-02 sshd[31187]: Accepted password for devops from 10.0.1.15 port 44110 ssh2
+2026-12-24T19:07:32Z app-server-01 sshd[48270]: Accepted password for devops from 10.0.1.22 port 39078 ssh2
+2026-12-24T19:09:35Z bastion-01 sshd[47331]: Accepted password for ops from 10.0.1.15 port 42032 ssh2
+2026-12-24T19:12:10Z app-server-01 sshd[37781]: Accepted password for ops from 10.0.1.22 port 39283 ssh2
+2026-12-24T19:13:50Z bastion-01 sshd[52631]: Accepted password for devops from 172.16.0.12 port 58695 ssh2
+2026-12-24T19:33:00Z app-server-01 sshd[38523]: Accepted password for deploy from 172.16.0.12 port 55722 ssh2
+2026-12-24T19:38:51Z auth-server-01 sshd[20492]: Accepted password for deploy from 10.0.1.22 port 47629 ssh2
+2026-12-24T19:44:30Z app-server-01 sshd[35439]: Accepted password for analyst from 10.0.1.15 port 47407 ssh2
+2026-12-24T19:52:29Z app-server-01 sshd[7048]: Accepted password for analyst from 10.0.1.15 port 53552 ssh2
+2026-12-24T19:54:24Z app-server-02 sshd[22847]: Accepted password for devops from 192.168.1.40 port 35438 ssh2
+2026-12-24T20:02:59Z app-server-02 sshd[55720]: Accepted password for ops from 10.0.1.15 port 37667 ssh2
+2026-12-24T20:08:17Z bastion-01 sshd[19327]: Accepted password for analyst from 10.0.1.15 port 52302 ssh2
+2026-12-24T20:13:36Z auth-server-01 sshd[16435]: Failed password for deploy from 192.168.1.40 port 47406 ssh2
+2026-12-24T20:15:17Z bastion-01 sshd[46401]: Accepted password for deploy from 172.16.0.12 port 40511 ssh2
+2026-12-24T20:15:18Z bastion-01 sshd[34607]: Accepted password for ops from 192.168.1.40 port 49062 ssh2
+2026-12-24T20:22:02Z app-server-01 sshd[11292]: Accepted password for deploy from 10.0.1.22 port 40627 ssh2
+2026-12-24T20:22:33Z app-server-02 sshd[17162]: Accepted password for analyst from 172.16.0.12 port 57179 ssh2
+2026-12-24T20:24:09Z auth-server-01 sshd[9577]: Accepted password for ops from 192.168.1.40 port 54777 ssh2
+2026-12-24T20:27:53Z auth-server-01 sshd[6178]: Failed password for invalid user test from 45.155.205.99 port 44992 ssh2
+2026-12-24T20:43:09Z app-server-01 sshd[64851]: Accepted password for devops from 172.16.0.12 port 34554 ssh2
+2026-12-24T20:43:41Z app-server-01 sshd[5917]: Accepted password for analyst from 10.0.1.22 port 54761 ssh2
+2026-12-24T20:44:32Z bastion-01 sshd[52820]: Failed password for test from 185.220.101.45 port 44549 ssh2
+2026-12-24T20:44:42Z bastion-01 sshd[61565]: Failed password for test from 185.220.101.45 port 35204 ssh2
+2026-12-24T20:44:52Z bastion-01 sshd[42729]: Failed password for invalid user test from 185.220.101.45 port 33077 ssh2
+2026-12-24T20:45:12Z bastion-01 sshd[23321]: Failed password for oracle from 185.220.101.45 port 52598 ssh2
+2026-12-24T20:45:13Z bastion-01 sshd[20613]: Failed password for invalid user oracle from 185.220.101.45 port 38091 ssh2
+2026-12-24T20:45:17Z bastion-01 sshd[43843]: Failed password for test from 185.220.101.45 port 60890 ssh2
+2026-12-24T20:45:22Z bastion-01 sshd[8606]: Failed password for invalid user test from 185.220.101.45 port 60008 ssh2
+2026-12-24T20:45:28Z bastion-01 sshd[1340]: Failed password for invalid user postgres from 185.220.101.45 port 42869 ssh2
+2026-12-24T20:45:30Z bastion-01 sshd[27560]: Failed password for invalid user postgres from 185.220.101.45 port 45195 ssh2
+2026-12-24T20:45:35Z bastion-01 sshd[17956]: Failed password for oracle from 185.220.101.45 port 40042 ssh2
+2026-12-24T20:45:46Z bastion-01 sshd[51394]: Failed password for test from 185.220.101.45 port 40902 ssh2
+2026-12-24T20:45:52Z bastion-01 sshd[2480]: Failed password for ubuntu from 185.220.101.45 port 60593 ssh2
+2026-12-24T20:46:14Z bastion-01 sshd[20689]: Failed password for oracle from 185.220.101.45 port 43275 ssh2
+2026-12-24T20:46:18Z bastion-01 sshd[52806]: Failed password for invalid user test from 185.220.101.45 port 55355 ssh2
+2026-12-24T20:46:32Z bastion-01 sshd[49474]: Failed password for invalid user ubuntu from 185.220.101.45 port 45535 ssh2
+2026-12-24T20:46:45Z bastion-01 sshd[43401]: Failed password for root from 185.220.101.45 port 52844 ssh2
+2026-12-24T20:46:58Z bastion-01 sshd[61867]: Failed password for invalid user ubuntu from 185.220.101.45 port 60634 ssh2
+2026-12-24T20:47:06Z bastion-01 sshd[29244]: Failed password for invalid user oracle from 185.220.101.45 port 47475 ssh2
+2026-12-24T20:47:15Z bastion-01 sshd[31006]: Failed password for invalid user admin from 185.220.101.45 port 36273 ssh2
+2026-12-24T20:47:20Z bastion-01 sshd[32392]: Failed password for admin from 185.220.101.45 port 43063 ssh2
+2026-12-24T20:47:27Z bastion-01 sshd[39471]: Failed password for test from 185.220.101.45 port 37492 ssh2
+2026-12-24T20:47:50Z bastion-01 sshd[14855]: Failed password for invalid user oracle from 185.220.101.45 port 55452 ssh2
+2026-12-24T20:48:02Z bastion-01 sshd[17559]: Failed password for admin from 185.220.101.45 port 54351 ssh2
+2026-12-24T20:48:29Z bastion-01 sshd[11107]: Failed password for test from 185.220.101.45 port 45219 ssh2
+2026-12-24T20:48:31Z bastion-01 sshd[7699]: Failed password for root from 185.220.101.45 port 37109 ssh2
+2026-12-24T20:48:34Z bastion-01 sshd[52350]: Failed password for invalid user postgres from 185.220.101.45 port 47531 ssh2
+2026-12-24T20:48:53Z bastion-01 sshd[28119]: Failed password for root from 185.220.101.45 port 45475 ssh2
+2026-12-24T20:48:53Z bastion-01 sshd[55478]: Failed password for root from 185.220.101.45 port 55470 ssh2
+2026-12-24T20:48:57Z bastion-01 sshd[53301]: Failed password for invalid user test from 185.220.101.45 port 40843 ssh2
+2026-12-24T20:49:14Z bastion-01 sshd[23483]: Failed password for invalid user admin from 185.220.101.45 port 47688 ssh2
+2026-12-24T20:49:21Z bastion-01 sshd[20100]: Failed password for test from 185.220.101.45 port 56848 ssh2
+2026-12-24T20:49:27Z bastion-01 sshd[57604]: Failed password for root from 185.220.101.45 port 45391 ssh2
+2026-12-24T20:49:32Z bastion-01 sshd[29850]: Failed password for postgres from 185.220.101.45 port 43736 ssh2
+2026-12-24T20:49:34Z bastion-01 sshd[64289]: Failed password for invalid user postgres from 185.220.101.45 port 58858 ssh2
+2026-12-24T20:49:37Z app-server-02 sshd[9519]: Accepted password for devops from 10.0.1.15 port 50469 ssh2
+2026-12-24T20:49:49Z bastion-01 sshd[4519]: Failed password for invalid user postgres from 185.220.101.45 port 35968 ssh2
+2026-12-24T20:49:51Z bastion-01 sshd[32205]: Failed password for postgres from 185.220.101.45 port 35966 ssh2
+2026-12-24T20:49:57Z bastion-01 sshd[37321]: Failed password for invalid user oracle from 185.220.101.45 port 35817 ssh2
+2026-12-24T20:50:04Z bastion-01 sshd[17495]: Failed password for test from 185.220.101.45 port 40848 ssh2
+2026-12-24T20:50:18Z bastion-01 sshd[26633]: Failed password for invalid user test from 185.220.101.45 port 47941 ssh2
+2026-12-24T20:50:21Z bastion-01 sshd[5847]: Failed password for invalid user oracle from 185.220.101.45 port 47483 ssh2
+2026-12-24T20:50:24Z bastion-01 sshd[12108]: Failed password for invalid user ubuntu from 185.220.101.45 port 37317 ssh2
+2026-12-24T20:50:33Z bastion-01 sshd[45370]: Failed password for invalid user ubuntu from 185.220.101.45 port 50481 ssh2
+2026-12-24T20:50:37Z bastion-01 sshd[24921]: Failed password for invalid user oracle from 185.220.101.45 port 36499 ssh2
+2026-12-24T20:50:40Z bastion-01 sshd[22772]: Failed password for invalid user oracle from 185.220.101.45 port 60345 ssh2
+2026-12-24T20:50:41Z bastion-01 sshd[64499]: Failed password for invalid user ubuntu from 185.220.101.45 port 58115 ssh2
+2026-12-24T20:50:45Z bastion-01 sshd[36020]: Failed password for invalid user test from 185.220.101.45 port 49368 ssh2
+2026-12-24T20:50:52Z bastion-01 sshd[7769]: Failed password for root from 185.220.101.45 port 33628 ssh2
+2026-12-24T20:50:53Z bastion-01 sshd[45104]: Failed password for admin from 185.220.101.45 port 49129 ssh2
+2026-12-24T20:51:06Z bastion-01 sshd[20644]: Failed password for root from 185.220.101.45 port 48635 ssh2
+2026-12-24T20:51:38Z bastion-01 sshd[21900]: Failed password for invalid user ubuntu from 185.220.101.45 port 34969 ssh2
+2026-12-24T20:51:47Z bastion-01 sshd[62798]: Failed password for invalid user admin from 185.220.101.45 port 55979 ssh2
+2026-12-24T20:52:09Z bastion-01 sshd[7851]: Failed password for postgres from 185.220.101.45 port 42448 ssh2
+2026-12-24T20:52:15Z auth-server-01 sshd[15040]: Accepted password for ops from 10.0.1.22 port 50437 ssh2
+2026-12-24T20:52:19Z bastion-01 sshd[10563]: Failed password for invalid user admin from 185.220.101.45 port 34841 ssh2
+2026-12-24T20:52:26Z bastion-01 sshd[56399]: Failed password for test from 185.220.101.45 port 46986 ssh2
+2026-12-24T20:52:27Z bastion-01 sshd[10879]: Failed password for root from 185.220.101.45 port 44071 ssh2
+2026-12-24T20:53:04Z bastion-01 sshd[39916]: Failed password for root from 185.220.101.45 port 53679 ssh2
+2026-12-24T20:53:11Z bastion-01 sshd[37930]: Failed password for root from 185.220.101.45 port 54332 ssh2
+2026-12-24T20:53:13Z bastion-01 sshd[12791]: Failed password for invalid user oracle from 185.220.101.45 port 55106 ssh2
+2026-12-24T20:53:21Z bastion-01 sshd[62678]: Failed password for invalid user postgres from 185.220.101.45 port 45069 ssh2
+2026-12-24T20:53:26Z bastion-01 sshd[39044]: Failed password for invalid user oracle from 185.220.101.45 port 55301 ssh2
+2026-12-24T20:53:27Z bastion-01 sshd[60323]: Failed password for invalid user oracle from 185.220.101.45 port 40722 ssh2
+2026-12-24T20:53:31Z bastion-01 sshd[43272]: Failed password for invalid user test from 185.220.101.45 port 54967 ssh2
+2026-12-24T20:53:34Z bastion-01 sshd[57227]: Failed password for oracle from 185.220.101.45 port 35892 ssh2
+2026-12-24T20:53:44Z bastion-01 sshd[52247]: Failed password for invalid user ubuntu from 185.220.101.45 port 40711 ssh2
+2026-12-24T20:53:54Z bastion-01 sshd[44297]: Failed password for root from 185.220.101.45 port 45222 ssh2
+2026-12-24T21:03:51Z bastion-01 sshd[7120]: Failed password for admin from 91.240.118.172 port 59586 ssh2
+2026-12-24T21:06:38Z app-server-01 sshd[51011]: Accepted password for devops from 172.16.0.12 port 38021 ssh2
+2026-12-24T21:11:24Z bastion-01 sshd[19704]: Accepted password for deploy from 10.0.1.22 port 53932 ssh2
+2026-12-24T21:13:17Z app-server-02 sshd[20736]: Accepted password for ops from 172.16.0.12 port 36760 ssh2
+2026-12-24T21:34:03Z bastion-01 sshd[47196]: Accepted password for ops from 192.168.1.40 port 39560 ssh2
+2026-12-24T21:35:45Z app-server-01 sshd[61847]: Accepted password for ops from 10.0.1.22 port 43746 ssh2
+2026-12-24T21:54:08Z app-server-02 sshd[27569]: Accepted password for analyst from 10.0.1.15 port 55249 ssh2
+2026-12-24T21:57:56Z auth-server-01 sshd[2518]: Failed password for admin from 45.155.205.99 port 35718 ssh2
+2026-12-24T21:58:54Z bastion-01 sshd[24004]: Accepted password for devops from 172.16.0.12 port 32968 ssh2
+2026-12-24T22:01:37Z auth-server-01 sshd[9450]: Accepted password for deploy from 192.168.1.40 port 52266 ssh2
+2026-12-24T22:07:03Z app-server-02 sshd[51011]: Accepted password for ops from 172.16.0.12 port 37989 ssh2
+2026-12-24T22:08:59Z app-server-01 sshd[4286]: Accepted password for devops from 10.0.1.15 port 51910 ssh2
+2026-12-24T22:09:09Z auth-server-01 sshd[40728]: Accepted password for devops from 192.168.1.40 port 49526 ssh2
+2026-12-24T22:09:11Z auth-server-01 sshd[10924]: Accepted password for ops from 172.16.0.12 port 46299 ssh2
+2026-12-24T22:09:19Z app-server-02 sshd[31124]: Accepted password for analyst from 192.168.1.40 port 50237 ssh2
+2026-12-24T22:21:02Z app-server-02 sshd[31570]: Accepted password for devops from 10.0.1.22 port 36782 ssh2
+2026-12-24T22:21:28Z bastion-01 sshd[64922]: Accepted password for analyst from 10.0.1.15 port 45833 ssh2
+2026-12-24T22:26:51Z app-server-02 sshd[46711]: Accepted password for devops from 172.16.0.12 port 40593 ssh2
+2026-12-24T22:39:01Z app-server-02 sshd[30799]: Accepted password for ops from 192.168.1.40 port 43478 ssh2
+2026-12-24T22:40:16Z bastion-01 sshd[21086]: Accepted password for ops from 10.0.1.22 port 47379 ssh2
+2026-12-24T22:41:40Z auth-server-01 sshd[63530]: Accepted password for ops from 10.0.1.15 port 43144 ssh2
+2026-12-24T22:44:23Z auth-server-01 sshd[46460]: Accepted password for ops from 10.0.1.15 port 49003 ssh2
+2026-12-24T22:45:14Z bastion-01 sshd[44475]: Accepted password for analyst from 192.168.1.40 port 60555 ssh2
+2026-12-24T22:51:17Z bastion-01 sshd[63719]: Accepted password for devops from 10.0.1.15 port 33270 ssh2
+2026-12-24T22:52:28Z app-server-02 sshd[9252]: Accepted password for deploy from 10.0.1.22 port 58555 ssh2
+2026-12-24T23:08:36Z app-server-02 sshd[25251]: Accepted password for deploy from 10.0.1.15 port 42979 ssh2
+2026-12-24T23:17:08Z app-server-02 sshd[49034]: Accepted password for analyst from 10.0.1.22 port 54299 ssh2
+2026-12-24T23:22:52Z app-server-01 sshd[37044]: Accepted password for analyst from 10.0.1.22 port 50533 ssh2
+2026-12-24T23:32:05Z app-server-01 sshd[38874]: Accepted password for ops from 10.0.1.22 port 49394 ssh2
+2026-12-24T23:45:33Z app-server-02 sshd[45699]: Accepted password for analyst from 172.16.0.12 port 40944 ssh2
+2026-12-24T23:46:59Z bastion-01 sshd[29225]: Accepted password for ops from 10.0.1.22 port 37538 ssh2
+2026-12-24T23:58:51Z bastion-01 sshd[61157]: Accepted password for analyst from 10.0.1.15 port 42037 ssh2
+2026-12-25T00:07:52Z auth-server-01 sshd[59293]: Accepted password for ops from 192.168.1.40 port 45875 ssh2
+2026-12-25T00:10:28Z app-server-02 sshd[29166]: Accepted password for analyst from 10.0.1.15 port 36944 ssh2
+2026-12-25T00:14:32Z app-server-01 sshd[36103]: Failed password for test from 198.51.100.77 port 56511 ssh2
+2026-12-25T00:17:58Z app-server-02 sshd[37462]: Accepted password for analyst from 10.0.1.15 port 34733 ssh2
+2026-12-25T00:20:44Z app-server-02 sshd[36348]: Failed password for ops from 192.168.1.40 port 58282 ssh2
+2026-12-25T00:21:56Z auth-server-01 sshd[30395]: Accepted password for devops from 192.168.1.40 port 45137 ssh2
+2026-12-25T00:34:18Z bastion-01 sshd[30714]: Failed password for admin from 91.240.118.172 port 53598 ssh2
+2026-12-25T00:38:07Z auth-server-01 sshd[64325]: Failed password for analyst from 10.0.1.22 port 38078 ssh2
+2026-12-25T00:44:27Z auth-server-01 sshd[40052]: Accepted password for deploy from 10.0.1.15 port 48105 ssh2
+2026-12-25T00:52:25Z app-server-02 sshd[17711]: Accepted password for deploy from 172.16.0.12 port 39430 ssh2
+2026-12-25T00:53:23Z bastion-01 sshd[44835]: Failed password for admin from 198.51.100.77 port 55022 ssh2
+2026-12-25T01:08:28Z bastion-01 sshd[49877]: Accepted password for devops from 10.0.1.15 port 43893 ssh2
+2026-12-25T01:08:52Z bastion-01 sshd[54507]: Accepted password for deploy from 10.0.1.15 port 32866 ssh2
+2026-12-25T01:09:59Z bastion-01 sshd[16451]: Failed password for ubuntu from 185.220.101.45 port 45421 ssh2
+2026-12-25T01:11:09Z auth-server-01 sshd[13210]: Failed password for deploy from 10.0.1.15 port 57311 ssh2
+2026-12-25T01:23:27Z bastion-01 sshd[53467]: Accepted password for devops from 172.16.0.12 port 36348 ssh2
+2026-12-25T01:24:50Z bastion-01 sshd[3965]: Accepted password for devops from 192.168.1.40 port 45894 ssh2
+2026-12-25T01:25:58Z app-server-01 sshd[62708]: Accepted password for deploy from 10.0.1.15 port 51435 ssh2
+2026-12-25T01:27:20Z app-server-02 sshd[21067]: Accepted password for ops from 192.168.1.40 port 54524 ssh2
+2026-12-25T01:36:03Z bastion-01 sshd[27371]: Accepted password for devops from 10.0.1.22 port 55614 ssh2
+2026-12-25T01:41:20Z bastion-01 sshd[58252]: Failed password for ubuntu from 185.220.101.45 port 54569 ssh2
+2026-12-25T01:44:48Z app-server-02 sshd[56217]: Accepted password for devops from 10.0.1.15 port 53434 ssh2
+2026-12-25T01:51:35Z app-server-02 sshd[14159]: Failed password for analyst from 192.168.1.40 port 37098 ssh2
+2026-12-25T01:59:43Z bastion-01 sshd[62256]: Accepted password for analyst from 10.0.1.22 port 41312 ssh2
+2026-12-25T02:02:23Z auth-server-01 sshd[45388]: Failed password for postgres from 91.240.118.172 port 57282 ssh2
+2026-12-25T02:04:50Z bastion-01 sshd[55716]: Accepted password for deploy from 192.168.1.40 port 35451 ssh2
+2026-12-25T02:07:59Z auth-server-01 sshd[11144]: Accepted password for deploy from 10.0.1.15 port 38990 ssh2
+2026-12-25T02:09:14Z auth-server-01 sshd[31606]: Accepted password for deploy from 10.0.1.15 port 56658 ssh2
+2026-12-25T02:09:29Z bastion-01 sshd[46900]: Accepted password for deploy from 10.0.1.15 port 34857 ssh2
+2026-12-25T02:11:15Z app-server-01 sshd[29220]: Failed password for invalid user ubuntu from 91.240.118.172 port 52509 ssh2
+2026-12-25T02:13:26Z bastion-01 sshd[24056]: Accepted password for analyst from 192.168.1.40 port 55799 ssh2
+2026-12-25T02:21:19Z app-server-01 sshd[40911]: Failed password for ubuntu from 45.155.205.99 port 54323 ssh2
+2026-12-25T02:30:57Z bastion-01 sshd[42653]: Accepted password for devops from 172.16.0.12 port 59923 ssh2
+2026-12-25T02:40:01Z app-server-01 sshd[27926]: Accepted password for devops from 172.16.0.12 port 44705 ssh2
+2026-12-25T02:40:59Z auth-server-01 sshd[8957]: Failed password for invalid user test from 45.155.205.99 port 33713 ssh2
+2026-12-25T02:44:14Z auth-server-01 sshd[32735]: Accepted password for devops from 192.168.1.40 port 47986 ssh2
+2026-12-25T02:44:49Z app-server-01 sshd[47762]: Accepted password for analyst from 192.168.1.40 port 42130 ssh2
+2026-12-25T02:45:46Z app-server-01 sshd[35468]: Accepted password for devops from 172.16.0.12 port 47740 ssh2
+2026-12-25T02:49:00Z auth-server-01 sshd[45277]: Accepted password for devops from 10.0.1.15 port 39770 ssh2
+2026-12-25T02:49:07Z auth-server-01 sshd[37759]: Accepted password for devops from 10.0.1.15 port 33084 ssh2
+2026-12-25T02:49:58Z bastion-01 sshd[12894]: Accepted password for ops from 10.0.1.15 port 51948 ssh2
+2026-12-25T02:51:54Z auth-server-01 sshd[32828]: Accepted password for analyst from 10.0.1.22 port 52660 ssh2
+2026-12-25T02:52:30Z auth-server-01 sshd[63295]: Failed password for oracle from 91.240.118.172 port 40504 ssh2
+2026-12-25T02:52:53Z app-server-01 sshd[59934]: Accepted password for devops from 10.0.1.15 port 35415 ssh2
+2026-12-25T02:53:38Z bastion-01 sshd[30303]: Accepted password for analyst from 172.16.0.12 port 34155 ssh2
+2026-12-25T02:53:43Z app-server-01 sshd[38612]: Accepted password for ops from 192.168.1.40 port 37279 ssh2
+2026-12-25T03:05:13Z bastion-01 sshd[54046]: Failed password for invalid user ubuntu from 198.51.100.77 port 32980 ssh2
+2026-12-25T03:07:06Z bastion-01 sshd[50268]: Failed password for invalid user test from 198.51.100.77 port 40869 ssh2
+2026-12-25T03:08:42Z app-server-02 sshd[50183]: Accepted password for ops from 192.168.1.40 port 47995 ssh2
+2026-12-25T03:11:25Z app-server-02 sshd[59895]: Accepted password for deploy from 192.168.1.40 port 56143 ssh2
+2026-12-25T03:17:24Z bastion-01 sshd[45094]: Accepted password for ops from 192.168.1.40 port 57311 ssh2
+2026-12-25T03:17:29Z app-server-01 sshd[21612]: Accepted password for ops from 10.0.1.15 port 41038 ssh2
+2026-12-25T03:33:44Z auth-server-01 sshd[18691]: Accepted password for devops from 192.168.1.40 port 53739 ssh2
+2026-12-25T03:34:43Z app-server-01 sshd[30473]: Accepted password for devops from 192.168.1.40 port 59304 ssh2
+2026-12-25T03:37:26Z auth-server-01 sshd[45638]: Accepted password for analyst from 192.168.1.40 port 51265 ssh2
+2026-12-25T03:40:16Z bastion-01 sshd[45407]: Accepted password for ops from 192.168.1.40 port 50678 ssh2
+2026-12-25T03:41:32Z bastion-01 sshd[9410]: Failed password for invalid user admin from 45.155.205.99 port 59934 ssh2
+2026-12-25T03:47:48Z bastion-01 sshd[46857]: Failed password for invalid user postgres from 198.51.100.77 port 45957 ssh2
+2026-12-25T03:48:29Z app-server-02 sshd[25106]: Failed password for analyst from 172.16.0.12 port 54994 ssh2
+2026-12-25T03:50:40Z bastion-01 sshd[27761]: Accepted password for deploy from 10.0.1.22 port 43689 ssh2
+2026-12-25T03:50:56Z app-server-01 sshd[42659]: Failed password for ubuntu from 185.220.101.45 port 45445 ssh2
+2026-12-25T03:55:10Z app-server-01 sshd[19814]: Accepted password for devops from 172.16.0.12 port 46165 ssh2
+2026-12-25T03:57:08Z auth-server-01 sshd[13478]: Accepted password for ops from 192.168.1.40 port 35858 ssh2
+2026-12-25T03:58:49Z auth-server-01 sshd[10760]: Failed password for invalid user admin from 91.240.118.172 port 52633 ssh2
+2026-12-25T03:59:58Z app-server-01 sshd[6978]: Accepted password for ops from 10.0.1.15 port 60023 ssh2
+2026-12-25T04:01:20Z app-server-01 sshd[25140]: Accepted password for ops from 192.168.1.40 port 43622 ssh2
+2026-12-25T04:03:57Z auth-server-01 sshd[30371]: Accepted password for analyst from 10.0.1.22 port 58750 ssh2
+2026-12-25T04:04:17Z auth-server-01 sshd[51988]: Accepted password for deploy from 172.16.0.12 port 44631 ssh2
+2026-12-25T04:05:53Z app-server-01 sshd[62783]: Accepted password for ops from 172.16.0.12 port 44294 ssh2
+2026-12-25T04:10:08Z app-server-02 sshd[46588]: Accepted password for ops from 10.0.1.22 port 52573 ssh2
+2026-12-25T04:10:28Z app-server-02 sshd[14242]: Accepted password for analyst from 10.0.1.22 port 59898 ssh2
+2026-12-25T04:12:03Z bastion-01 sshd[37732]: Accepted password for analyst from 10.0.1.15 port 58831 ssh2
+2026-12-25T04:17:57Z auth-server-01 sshd[16973]: Accepted password for ops from 10.0.1.22 port 47735 ssh2
+2026-12-25T04:32:54Z auth-server-01 sshd[62541]: Accepted password for analyst from 10.0.1.22 port 41934 ssh2
+2026-12-25T04:38:09Z app-server-01 sshd[38815]: Accepted password for devops from 10.0.1.22 port 53393 ssh2
+2026-12-25T04:50:28Z auth-server-01 sshd[12514]: Accepted password for devops from 192.168.1.40 port 37001 ssh2
+2026-12-25T05:04:34Z app-server-02 sshd[62958]: Accepted password for analyst from 172.16.0.12 port 52923 ssh2
+2026-12-25T05:04:41Z bastion-01 sshd[16346]: Failed password for invalid user admin from 91.240.118.172 port 59499 ssh2
+2026-12-25T05:05:23Z auth-server-01 sshd[18880]: Failed password for invalid user test from 198.51.100.77 port 39086 ssh2
+2026-12-25T05:06:37Z auth-server-01 sshd[55432]: Accepted password for devops from 172.16.0.12 port 50720 ssh2
+2026-12-25T05:09:02Z bastion-01 sshd[9680]: Failed password for analyst from 192.168.1.40 port 44204 ssh2
+2026-12-25T05:09:12Z bastion-01 sshd[1829]: Accepted password for ops from 10.0.1.15 port 60606 ssh2
+2026-12-25T05:13:05Z bastion-01 sshd[54775]: Accepted password for analyst from 172.16.0.12 port 32852 ssh2
+2026-12-25T05:13:17Z app-server-01 sshd[56793]: Accepted password for deploy from 10.0.1.22 port 38857 ssh2
+2026-12-25T05:16:06Z auth-server-01 sshd[33773]: Accepted password for devops from 192.168.1.40 port 34087 ssh2
+2026-12-25T05:19:05Z app-server-01 sshd[35773]: Accepted password for analyst from 192.168.1.40 port 49478 ssh2
+2026-12-25T05:23:09Z app-server-01 sshd[23621]: Accepted password for ops from 192.168.1.40 port 46855 ssh2
+2026-12-25T05:32:30Z app-server-02 sshd[6610]: Accepted password for ops from 10.0.1.22 port 40676 ssh2
+2026-12-25T05:34:56Z auth-server-01 sshd[60869]: Accepted password for analyst from 172.16.0.12 port 51172 ssh2
+2026-12-25T05:45:29Z auth-server-01 sshd[30524]: Accepted password for ops from 192.168.1.40 port 47275 ssh2
+2026-12-25T05:52:18Z auth-server-01 sshd[51407]: Failed password for invalid user test from 91.240.118.172 port 46184 ssh2
+2026-12-25T05:56:38Z auth-server-01 sshd[64200]: Failed password for invalid user test from 45.155.205.99 port 39708 ssh2
+2026-12-25T06:07:37Z app-server-02 sshd[9414]: Accepted password for devops from 192.168.1.40 port 54386 ssh2
+2026-12-25T06:10:43Z app-server-01 sshd[60436]: Accepted password for deploy from 10.0.1.15 port 45679 ssh2
+2026-12-25T06:12:58Z app-server-01 sshd[60849]: Accepted password for devops from 10.0.1.15 port 38504 ssh2
+2026-12-25T06:14:15Z bastion-01 sshd[2123]: Failed password for root from 45.155.205.99 port 49224 ssh2
+2026-12-25T06:16:20Z app-server-01 sshd[56520]: Accepted password for analyst from 192.168.1.40 port 36290 ssh2
+2026-12-25T06:16:56Z bastion-01 sshd[51370]: Accepted password for analyst from 172.16.0.12 port 53771 ssh2
+2026-12-25T06:19:40Z app-server-02 sshd[32996]: Accepted password for ops from 10.0.1.15 port 39958 ssh2
+2026-12-25T06:23:53Z app-server-01 sshd[10068]: Accepted password for devops from 10.0.1.22 port 37710 ssh2
+2026-12-25T06:23:59Z auth-server-01 sshd[39491]: Accepted password for ops from 10.0.1.15 port 57090 ssh2
+2026-12-25T06:28:13Z app-server-01 sshd[35337]: Failed password for root from 185.220.101.45 port 33876 ssh2
+2026-12-25T06:29:13Z auth-server-01 sshd[28082]: Accepted password for analyst from 172.16.0.12 port 34544 ssh2
+2026-12-25T06:43:59Z auth-server-01 sshd[46586]: Failed password for root from 45.155.205.99 port 44026 ssh2
+2026-12-25T06:44:22Z auth-server-01 sshd[52367]: Failed password for invalid user admin from 91.240.118.172 port 58778 ssh2
+2026-12-25T06:44:27Z auth-server-01 sshd[53145]: Failed password for invalid user postgres from 45.155.205.99 port 50280 ssh2
+2026-12-25T06:44:28Z auth-server-01 sshd[21327]: Failed password for postgres from 91.240.118.172 port 55662 ssh2
+2026-12-25T06:44:37Z auth-server-01 sshd[38053]: Failed password for invalid user admin from 45.155.205.99 port 33779 ssh2
+2026-12-25T06:44:37Z auth-server-01 sshd[42978]: Failed password for oracle from 91.240.118.172 port 50350 ssh2
+2026-12-25T06:44:38Z auth-server-01 sshd[17263]: Failed password for oracle from 91.240.118.172 port 50901 ssh2
+2026-12-25T06:44:46Z auth-server-01 sshd[10175]: Failed password for root from 91.240.118.172 port 57424 ssh2
+2026-12-25T06:44:47Z auth-server-01 sshd[21535]: Failed password for invalid user ubuntu from 91.240.118.172 port 44812 ssh2
+2026-12-25T06:44:52Z auth-server-01 sshd[38533]: Failed password for ubuntu from 45.155.205.99 port 36510 ssh2
+2026-12-25T06:44:52Z auth-server-01 sshd[16799]: Failed password for invalid user test from 91.240.118.172 port 49138 ssh2
+2026-12-25T06:44:53Z auth-server-01 sshd[23801]: Failed password for postgres from 45.155.205.99 port 44301 ssh2
+2026-12-25T06:44:55Z auth-server-01 sshd[51831]: Failed password for invalid user admin from 45.155.205.99 port 59371 ssh2
+2026-12-25T06:44:59Z auth-server-01 sshd[46968]: Failed password for invalid user admin from 45.155.205.99 port 37116 ssh2
+2026-12-25T06:45:02Z auth-server-01 sshd[26351]: Failed password for invalid user oracle from 91.240.118.172 port 60975 ssh2
+2026-12-25T06:45:07Z auth-server-01 sshd[34477]: Failed password for invalid user postgres from 45.155.205.99 port 45497 ssh2
+2026-12-25T06:45:07Z auth-server-01 sshd[38842]: Failed password for ubuntu from 45.155.205.99 port 53490 ssh2
+2026-12-25T06:45:21Z auth-server-01 sshd[22210]: Failed password for invalid user ubuntu from 45.155.205.99 port 55838 ssh2
+2026-12-25T06:45:24Z auth-server-01 sshd[37169]: Failed password for invalid user ubuntu from 45.155.205.99 port 38015 ssh2
+2026-12-25T06:45:30Z auth-server-01 sshd[42974]: Failed password for invalid user postgres from 45.155.205.99 port 54306 ssh2
+2026-12-25T06:45:44Z auth-server-01 sshd[32248]: Failed password for invalid user admin from 45.155.205.99 port 35321 ssh2
+2026-12-25T06:45:44Z auth-server-01 sshd[42161]: Failed password for admin from 91.240.118.172 port 57287 ssh2
+2026-12-25T06:45:52Z auth-server-01 sshd[26104]: Failed password for test from 45.155.205.99 port 35695 ssh2
+2026-12-25T06:45:57Z auth-server-01 sshd[21013]: Failed password for invalid user admin from 45.155.205.99 port 36600 ssh2
+2026-12-25T06:46:07Z app-server-01 sshd[4315]: Failed password for devops from 10.0.1.15 port 54137 ssh2
+2026-12-25T06:46:09Z auth-server-01 sshd[44955]: Failed password for oracle from 45.155.205.99 port 48807 ssh2
+2026-12-25T06:46:09Z auth-server-01 sshd[15138]: Failed password for root from 91.240.118.172 port 34073 ssh2
+2026-12-25T06:46:11Z auth-server-01 sshd[63416]: Failed password for oracle from 45.155.205.99 port 60883 ssh2
+2026-12-25T06:46:15Z auth-server-01 sshd[15735]: Failed password for invalid user ubuntu from 45.155.205.99 port 50384 ssh2
+2026-12-25T06:46:17Z auth-server-01 sshd[6478]: Failed password for root from 91.240.118.172 port 42923 ssh2
+2026-12-25T06:46:27Z auth-server-01 sshd[58331]: Failed password for invalid user postgres from 45.155.205.99 port 33824 ssh2
+2026-12-25T06:46:29Z auth-server-01 sshd[11418]: Failed password for root from 45.155.205.99 port 41747 ssh2
+2026-12-25T06:46:35Z auth-server-01 sshd[40123]: Failed password for invalid user oracle from 45.155.205.99 port 45502 ssh2
+2026-12-25T06:46:36Z auth-server-01 sshd[52844]: Failed password for invalid user admin from 91.240.118.172 port 37349 ssh2
+2026-12-25T06:46:39Z auth-server-01 sshd[55295]: Failed password for invalid user test from 45.155.205.99 port 40879 ssh2
+2026-12-25T06:46:41Z auth-server-01 sshd[13915]: Failed password for root from 45.155.205.99 port 47761 ssh2
+2026-12-25T06:46:42Z auth-server-01 sshd[39139]: Failed password for invalid user test from 45.155.205.99 port 32849 ssh2
+2026-12-25T06:46:48Z bastion-01 sshd[17864]: Failed password for ops from 172.16.0.12 port 57781 ssh2
+2026-12-25T06:47:05Z auth-server-01 sshd[44549]: Failed password for invalid user admin from 45.155.205.99 port 54031 ssh2
+2026-12-25T06:47:07Z auth-server-01 sshd[30621]: Failed password for test from 45.155.205.99 port 35242 ssh2
+2026-12-25T06:47:14Z app-server-01 sshd[37192]: Accepted password for deploy from 172.16.0.12 port 46137 ssh2
+2026-12-25T06:47:14Z auth-server-01 sshd[1291]: Failed password for invalid user admin from 45.155.205.99 port 55860 ssh2
+2026-12-25T06:47:15Z auth-server-01 sshd[39432]: Failed password for test from 91.240.118.172 port 53552 ssh2
+2026-12-25T06:47:27Z auth-server-01 sshd[47539]: Failed password for invalid user postgres from 45.155.205.99 port 60289 ssh2
+2026-12-25T06:47:32Z auth-server-01 sshd[7711]: Failed password for test from 45.155.205.99 port 56884 ssh2
+2026-12-25T06:47:34Z auth-server-01 sshd[55057]: Failed password for invalid user postgres from 45.155.205.99 port 39709 ssh2
+2026-12-25T06:47:34Z auth-server-01 sshd[14259]: Failed password for admin from 45.155.205.99 port 55331 ssh2
+2026-12-25T06:47:34Z auth-server-01 sshd[43957]: Failed password for invalid user test from 45.155.205.99 port 35756 ssh2
+2026-12-25T06:47:45Z auth-server-01 sshd[41593]: Failed password for ubuntu from 45.155.205.99 port 34524 ssh2
+2026-12-25T06:47:49Z auth-server-01 sshd[38070]: Failed password for invalid user postgres from 45.155.205.99 port 57098 ssh2
+2026-12-25T06:47:49Z auth-server-01 sshd[42604]: Failed password for invalid user test from 45.155.205.99 port 54530 ssh2
+2026-12-25T06:47:51Z auth-server-01 sshd[16194]: Failed password for postgres from 45.155.205.99 port 58908 ssh2
+2026-12-25T06:48:03Z auth-server-01 sshd[9947]: Failed password for postgres from 45.155.205.99 port 39161 ssh2
+2026-12-25T06:48:05Z auth-server-01 sshd[19929]: Failed password for invalid user admin from 45.155.205.99 port 37365 ssh2
+2026-12-25T06:48:11Z auth-server-01 sshd[51273]: Failed password for postgres from 91.240.118.172 port 46380 ssh2
+2026-12-25T06:48:13Z auth-server-01 sshd[43799]: Failed password for postgres from 45.155.205.99 port 48987 ssh2
+2026-12-25T06:48:15Z auth-server-01 sshd[13363]: Failed password for invalid user postgres from 91.240.118.172 port 57273 ssh2
+2026-12-25T06:48:16Z auth-server-01 sshd[61353]: Failed password for invalid user admin from 91.240.118.172 port 39426 ssh2
+2026-12-25T06:48:20Z auth-server-01 sshd[45563]: Failed password for root from 45.155.205.99 port 47351 ssh2
+2026-12-25T06:48:25Z auth-server-01 sshd[59243]: Failed password for ubuntu from 91.240.118.172 port 33163 ssh2
+2026-12-25T06:48:30Z auth-server-01 sshd[46444]: Failed password for invalid user admin from 45.155.205.99 port 53911 ssh2
+2026-12-25T06:48:34Z auth-server-01 sshd[45757]: Failed password for postgres from 91.240.118.172 port 38429 ssh2
+2026-12-25T06:48:44Z auth-server-01 sshd[56864]: Failed password for ubuntu from 45.155.205.99 port 48671 ssh2
+2026-12-25T06:48:46Z auth-server-01 sshd[23991]: Failed password for invalid user ubuntu from 45.155.205.99 port 50209 ssh2
+2026-12-25T06:48:49Z auth-server-01 sshd[26146]: Failed password for invalid user admin from 45.155.205.99 port 46630 ssh2
+2026-12-25T06:48:50Z auth-server-01 sshd[7668]: Failed password for invalid user oracle from 45.155.205.99 port 58966 ssh2
+2026-12-25T06:48:56Z auth-server-01 sshd[48841]: Failed password for ubuntu from 91.240.118.172 port 45351 ssh2
+2026-12-25T06:48:57Z auth-server-01 sshd[6554]: Failed password for invalid user admin from 45.155.205.99 port 54791 ssh2
+2026-12-25T06:49:00Z app-server-02 sshd[41104]: Accepted password for ops from 172.16.0.12 port 35593 ssh2
+2026-12-25T06:49:06Z auth-server-01 sshd[19672]: Failed password for invalid user test from 91.240.118.172 port 58293 ssh2
+2026-12-25T06:49:07Z auth-server-01 sshd[42469]: Failed password for admin from 45.155.205.99 port 46798 ssh2
+2026-12-25T06:49:07Z auth-server-01 sshd[43599]: Failed password for invalid user postgres from 91.240.118.172 port 38145 ssh2
+2026-12-25T06:49:10Z auth-server-01 sshd[45994]: Failed password for invalid user admin from 91.240.118.172 port 47264 ssh2
+2026-12-25T06:49:15Z auth-server-01 sshd[52372]: Failed password for invalid user postgres from 45.155.205.99 port 60185 ssh2
+2026-12-25T06:49:15Z auth-server-01 sshd[21021]: Failed password for test from 45.155.205.99 port 56557 ssh2
+2026-12-25T06:49:30Z auth-server-01 sshd[24621]: Failed password for root from 45.155.205.99 port 40972 ssh2
+2026-12-25T06:49:41Z auth-server-01 sshd[53432]: Failed password for invalid user test from 45.155.205.99 port 38153 ssh2
+2026-12-25T06:49:41Z auth-server-01 sshd[10362]: Failed password for invalid user oracle from 91.240.118.172 port 35009 ssh2
+2026-12-25T06:49:42Z auth-server-01 sshd[54423]: Failed password for admin from 45.155.205.99 port 35888 ssh2
+2026-12-25T06:49:50Z auth-server-01 sshd[62363]: Failed password for postgres from 45.155.205.99 port 44861 ssh2
+2026-12-25T06:49:57Z bastion-01 sshd[51824]: Accepted password for analyst from 192.168.1.40 port 42043 ssh2
+2026-12-25T06:50:12Z auth-server-01 sshd[41246]: Failed password for invalid user postgres from 45.155.205.99 port 39233 ssh2
+2026-12-25T06:50:12Z auth-server-01 sshd[39530]: Failed password for ubuntu from 45.155.205.99 port 55349 ssh2
+2026-12-25T06:50:20Z auth-server-01 sshd[47121]: Failed password for root from 45.155.205.99 port 59268 ssh2
+2026-12-25T06:50:24Z auth-server-01 sshd[48119]: Failed password for invalid user oracle from 45.155.205.99 port 47230 ssh2
+2026-12-25T06:50:25Z auth-server-01 sshd[4172]: Failed password for root from 45.155.205.99 port 34273 ssh2
+2026-12-25T06:50:28Z auth-server-01 sshd[7101]: Failed password for oracle from 45.155.205.99 port 45968 ssh2
+2026-12-25T06:50:29Z auth-server-01 sshd[5783]: Failed password for invalid user oracle from 91.240.118.172 port 33314 ssh2
+2026-12-25T06:50:31Z auth-server-01 sshd[54304]: Failed password for admin from 91.240.118.172 port 57447 ssh2
+2026-12-25T06:50:36Z auth-server-01 sshd[14541]: Failed password for admin from 45.155.205.99 port 59425 ssh2
+2026-12-25T06:50:37Z auth-server-01 sshd[27974]: Failed password for ubuntu from 45.155.205.99 port 34710 ssh2
+2026-12-25T06:50:39Z auth-server-01 sshd[27081]: Failed password for ubuntu from 91.240.118.172 port 49368 ssh2
+2026-12-25T06:50:51Z auth-server-01 sshd[45144]: Failed password for ubuntu from 45.155.205.99 port 55901 ssh2
+2026-12-25T06:50:56Z auth-server-01 sshd[25042]: Failed password for root from 45.155.205.99 port 50529 ssh2
+2026-12-25T06:50:59Z auth-server-01 sshd[19585]: Failed password for invalid user oracle from 45.155.205.99 port 43835 ssh2
+2026-12-25T06:51:08Z auth-server-01 sshd[44149]: Failed password for invalid user admin from 91.240.118.172 port 42652 ssh2
+2026-12-25T06:51:08Z auth-server-01 sshd[16639]: Failed password for invalid user admin from 91.240.118.172 port 34665 ssh2
+2026-12-25T06:51:15Z auth-server-01 sshd[28676]: Failed password for invalid user admin from 45.155.205.99 port 55510 ssh2
+2026-12-25T06:51:16Z auth-server-01 sshd[54525]: Failed password for postgres from 45.155.205.99 port 35618 ssh2
+2026-12-25T06:51:50Z auth-server-01 sshd[57207]: Failed password for invalid user postgres from 45.155.205.99 port 37944 ssh2
+2026-12-25T06:52:27Z bastion-01 sshd[5818]: Accepted password for analyst from 10.0.1.15 port 45427 ssh2
+2026-12-25T06:58:11Z auth-server-01 sshd[4072]: Failed password for invalid user test from 91.240.118.172 port 44053 ssh2
+2026-12-25T07:01:23Z bastion-01 sshd[6918]: Accepted password for analyst from 10.0.1.15 port 58677 ssh2
+2026-12-25T07:04:54Z auth-server-01 sshd[43171]: Accepted password for devops from 10.0.1.15 port 58709 ssh2
+2026-12-25T07:13:27Z bastion-01 sshd[6582]: Accepted password for ops from 10.0.1.22 port 40900 ssh2
+2026-12-25T07:15:47Z app-server-01 sshd[37621]: Accepted password for analyst from 10.0.1.15 port 47919 ssh2
+2026-12-25T07:15:55Z app-server-02 sshd[31476]: Accepted password for analyst from 10.0.1.22 port 55688 ssh2
+2026-12-25T07:16:21Z app-server-01 sshd[5047]: Accepted password for devops from 10.0.1.22 port 59925 ssh2
+2026-12-25T07:22:56Z bastion-01 sshd[14934]: Accepted password for ops from 10.0.1.22 port 54245 ssh2
+2026-12-25T07:23:04Z app-server-01 sshd[40655]: Accepted password for analyst from 192.168.1.40 port 37795 ssh2
+2026-12-25T07:26:06Z app-server-01 sshd[40952]: Accepted password for devops from 10.0.1.22 port 57019 ssh2
+2026-12-25T07:36:41Z auth-server-01 sshd[59704]: Failed password for analyst from 10.0.1.22 port 45696 ssh2
+2026-12-25T07:39:36Z bastion-01 sshd[46827]: Accepted password for ops from 192.168.1.40 port 42442 ssh2
+2026-12-25T07:48:04Z app-server-01 sshd[61875]: Accepted password for ops from 172.16.0.12 port 42990 ssh2
+2026-12-25T07:58:38Z auth-server-01 sshd[12174]: Accepted password for ops from 10.0.1.22 port 49946 ssh2
+2026-12-25T07:58:39Z auth-server-01 sshd[24723]: Failed password for root from 198.51.100.77 port 39954 ssh2
+2026-12-25T08:04:53Z app-server-02 sshd[54284]: Accepted password for devops from 10.0.1.15 port 40402 ssh2
+2026-12-25T08:07:29Z bastion-01 sshd[42873]: Accepted password for ops from 192.168.1.40 port 46671 ssh2
+2026-12-25T08:15:53Z app-server-01 sshd[24064]: Accepted password for ops from 172.16.0.12 port 49392 ssh2
+2026-12-25T08:16:44Z app-server-02 sshd[12219]: Accepted password for analyst from 10.0.1.15 port 54353 ssh2
+2026-12-25T08:18:11Z bastion-01 sshd[22122]: Accepted password for deploy from 192.168.1.40 port 60676 ssh2
+2026-12-25T08:28:56Z bastion-01 sshd[30734]: Accepted password for deploy from 10.0.1.15 port 49333 ssh2
+2026-12-25T08:33:16Z app-server-02 sshd[57624]: Accepted password for ops from 192.168.1.40 port 35055 ssh2
+2026-12-25T08:39:52Z app-server-02 sshd[50821]: Accepted password for devops from 172.16.0.12 port 57643 ssh2
+2026-12-25T08:42:46Z bastion-01 sshd[53895]: Accepted password for deploy from 172.16.0.12 port 34191 ssh2
+2026-12-25T08:45:34Z auth-server-01 sshd[33857]: Failed password for invalid user test from 91.240.118.172 port 37711 ssh2
+2026-12-25T08:47:30Z app-server-01 sshd[51973]: Accepted password for analyst from 10.0.1.15 port 59614 ssh2
+2026-12-25T08:50:04Z bastion-01 sshd[15352]: Accepted password for analyst from 10.0.1.22 port 53628 ssh2
+2026-12-25T08:56:38Z auth-server-01 sshd[13600]: Accepted password for analyst from 10.0.1.22 port 40845 ssh2
+2026-12-25T08:57:46Z bastion-01 sshd[50308]: Failed password for ubuntu from 45.155.205.99 port 57296 ssh2
+2026-12-25T09:10:40Z bastion-01 sshd[39910]: Accepted password for ops from 192.168.1.40 port 43790 ssh2
+2026-12-25T09:12:46Z app-server-01 sshd[16385]: Accepted password for analyst from 10.0.1.22 port 53449 ssh2
+2026-12-25T09:14:01Z app-server-02 sshd[40141]: Accepted password for devops from 10.0.1.22 port 45112 ssh2
+2026-12-25T09:19:46Z app-server-02 sshd[61670]: Failed password for ops from 10.0.1.22 port 40525 ssh2
+2026-12-25T09:29:54Z bastion-01 sshd[56159]: Accepted password for devops from 10.0.1.22 port 53705 ssh2
+2026-12-25T09:30:08Z auth-server-01 sshd[50806]: Accepted password for devops from 192.168.1.40 port 34459 ssh2
+2026-12-25T09:36:20Z app-server-01 sshd[60205]: Accepted password for analyst from 172.16.0.12 port 53328 ssh2
+2026-12-25T09:38:33Z app-server-01 sshd[40119]: Accepted password for devops from 10.0.1.15 port 48319 ssh2
+2026-12-25T09:39:39Z app-server-02 sshd[48077]: Accepted password for ops from 10.0.1.22 port 55586 ssh2
+2026-12-25T09:42:06Z bastion-01 sshd[5319]: Accepted password for ops from 192.168.1.40 port 43571 ssh2
+2026-12-25T09:51:13Z bastion-01 sshd[9203]: Accepted password for deploy from 10.0.1.22 port 53248 ssh2
+2026-12-25T09:56:59Z app-server-02 sshd[53015]: Accepted password for deploy from 10.0.1.22 port 44613 ssh2
+2026-12-25T09:59:12Z bastion-01 sshd[25087]: Accepted password for devops from 172.16.0.12 port 52908 ssh2
+2026-12-25T09:59:14Z auth-server-01 sshd[55197]: Accepted password for deploy from 172.16.0.12 port 46782 ssh2
+2026-12-25T09:59:48Z app-server-01 sshd[33639]: Accepted password for analyst from 172.16.0.12 port 53318 ssh2
+2026-12-25T10:00:45Z app-server-01 sshd[2639]: Accepted password for devops from 10.0.1.22 port 57067 ssh2
+2026-12-25T10:08:01Z auth-server-01 sshd[9893]: Accepted password for analyst from 172.16.0.12 port 47896 ssh2
+2026-12-25T10:09:18Z app-server-01 sshd[4986]: Failed password for postgres from 185.220.101.45 port 48463 ssh2
+2026-12-25T10:12:33Z bastion-01 sshd[4968]: Accepted password for deploy from 172.16.0.12 port 45814 ssh2
+2026-12-25T10:13:54Z app-server-02 sshd[16484]: Accepted password for devops from 10.0.1.22 port 36136 ssh2
+2026-12-25T10:15:10Z auth-server-01 sshd[34324]: Accepted password for analyst from 10.0.1.22 port 44624 ssh2
+2026-12-25T10:15:24Z app-server-02 sshd[3565]: Accepted password for ops from 10.0.1.22 port 40886 ssh2
+2026-12-25T10:18:44Z app-server-01 sshd[42641]: Accepted password for analyst from 172.16.0.12 port 59764 ssh2
+2026-12-25T10:19:34Z app-server-01 sshd[40920]: Accepted password for devops from 10.0.1.22 port 53574 ssh2
+2026-12-25T10:22:54Z bastion-01 sshd[17358]: Accepted password for devops from 172.16.0.12 port 36485 ssh2
+2026-12-25T10:23:35Z bastion-01 sshd[29711]: Accepted password for devops from 10.0.1.22 port 49727 ssh2
+2026-12-25T10:23:46Z bastion-01 sshd[52863]: Accepted password for analyst from 172.16.0.12 port 37553 ssh2
+2026-12-25T10:28:16Z app-server-02 sshd[33461]: Accepted password for analyst from 10.0.1.15 port 33981 ssh2
+2026-12-25T10:34:09Z app-server-02 sshd[29185]: Failed password for invalid user postgres from 198.51.100.77 port 47564 ssh2
+2026-12-25T10:34:18Z app-server-02 sshd[5903]: Failed password for invalid user test from 198.51.100.77 port 48152 ssh2
+2026-12-25T10:57:11Z bastion-01 sshd[58014]: Failed password for root from 203.0.113.66 port 47724 ssh2
+2026-12-25T10:57:11Z auth-server-01 sshd[17651]: Failed password for invalid user admin from 203.0.113.66 port 53274 ssh2
+2026-12-25T10:57:11Z bastion-01 sshd[55596]: Failed password for root from 203.0.113.66 port 53831 ssh2
+2026-12-25T10:57:11Z auth-server-01 sshd[53998]: Failed password for admin from 203.0.113.66 port 52227 ssh2
+2026-12-25T10:57:11Z bastion-01 sshd[48326]: Failed password for root from 203.0.113.66 port 58276 ssh2
+2026-12-25T10:57:12Z auth-server-01 sshd[17894]: Failed password for invalid user admin from 203.0.113.66 port 46497 ssh2
+2026-12-25T10:57:12Z bastion-01 sshd[55029]: Failed password for root from 203.0.113.66 port 58188 ssh2
+2026-12-25T10:57:12Z auth-server-01 sshd[14431]: Failed password for admin from 203.0.113.66 port 44391 ssh2
+2026-12-25T10:57:12Z bastion-01 sshd[42803]: Failed password for root from 203.0.113.66 port 52114 ssh2
+2026-12-25T10:57:12Z auth-server-01 sshd[52794]: Failed password for invalid user admin from 203.0.113.66 port 58209 ssh2
+2026-12-25T10:57:13Z bastion-01 sshd[16442]: Failed password for root from 203.0.113.66 port 45207 ssh2
+2026-12-25T10:57:13Z auth-server-01 sshd[35592]: Failed password for admin from 203.0.113.66 port 57410 ssh2
+2026-12-25T10:57:13Z bastion-01 sshd[34244]: Failed password for root from 203.0.113.66 port 49897 ssh2
+2026-12-25T10:57:13Z auth-server-01 sshd[36802]: Failed password for invalid user admin from 203.0.113.66 port 52352 ssh2
+2026-12-25T10:57:13Z bastion-01 sshd[25126]: Failed password for root from 203.0.113.66 port 55086 ssh2
+2026-12-25T10:57:14Z auth-server-01 sshd[43902]: Failed password for admin from 203.0.113.66 port 43304 ssh2
+2026-12-25T10:57:14Z bastion-01 sshd[47024]: Failed password for root from 203.0.113.66 port 53395 ssh2
+2026-12-25T10:57:14Z auth-server-01 sshd[40688]: Failed password for invalid user admin from 203.0.113.66 port 40436 ssh2
+2026-12-25T10:57:14Z bastion-01 sshd[23584]: Failed password for root from 203.0.113.66 port 50051 ssh2
+2026-12-25T10:57:14Z auth-server-01 sshd[26999]: Failed password for admin from 203.0.113.66 port 59315 ssh2
+2026-12-25T10:57:15Z bastion-01 sshd[18563]: Failed password for root from 203.0.113.66 port 47998 ssh2
+2026-12-25T10:57:15Z auth-server-01 sshd[28625]: Failed password for invalid user admin from 203.0.113.66 port 57416 ssh2
+2026-12-25T10:57:15Z bastion-01 sshd[48240]: Failed password for root from 203.0.113.66 port 57600 ssh2
+2026-12-25T10:57:15Z auth-server-01 sshd[57806]: Failed password for admin from 203.0.113.66 port 53685 ssh2
+2026-12-25T10:57:15Z bastion-01 sshd[21927]: Failed password for root from 203.0.113.66 port 52215 ssh2
+2026-12-25T11:03:10Z bastion-01 sshd[41160]: Failed password for root from 203.0.113.66 port 58902 ssh2
+2026-12-25T11:03:10Z auth-server-01 sshd[45368]: Failed password for invalid user admin from 203.0.113.66 port 43099 ssh2
+2026-12-25T11:03:11Z bastion-01 sshd[17428]: Failed password for root from 203.0.113.66 port 43260 ssh2
+2026-12-25T11:03:11Z auth-server-01 sshd[54375]: Failed password for admin from 203.0.113.66 port 48954 ssh2
+2026-12-25T11:03:11Z bastion-01 sshd[56929]: Failed password for root from 203.0.113.66 port 49803 ssh2
+2026-12-25T11:03:11Z auth-server-01 sshd[42364]: Failed password for invalid user admin from 203.0.113.66 port 53486 ssh2
+2026-12-25T11:03:11Z bastion-01 sshd[25016]: Failed password for root from 203.0.113.66 port 42804 ssh2
+2026-12-25T11:03:12Z auth-server-01 sshd[37857]: Failed password for admin from 203.0.113.66 port 57329 ssh2
+2026-12-25T11:03:12Z bastion-01 sshd[36894]: Failed password for root from 203.0.113.66 port 47686 ssh2
+2026-12-25T11:03:12Z auth-server-01 sshd[13566]: Failed password for invalid user admin from 203.0.113.66 port 45374 ssh2
+2026-12-25T11:03:12Z bastion-01 sshd[27582]: Failed password for root from 203.0.113.66 port 46134 ssh2
+2026-12-25T11:03:12Z auth-server-01 sshd[44117]: Failed password for admin from 203.0.113.66 port 43785 ssh2
+2026-12-25T11:03:13Z bastion-01 sshd[38746]: Failed password for root from 203.0.113.66 port 42894 ssh2
+2026-12-25T11:03:13Z auth-server-01 sshd[20807]: Failed password for invalid user admin from 203.0.113.66 port 56481 ssh2
+2026-12-25T11:03:13Z bastion-01 sshd[46176]: Failed password for root from 203.0.113.66 port 53948 ssh2
+2026-12-25T11:03:13Z auth-server-01 sshd[23526]: Failed password for admin from 203.0.113.66 port 41139 ssh2
+2026-12-25T11:03:13Z bastion-01 sshd[54352]: Failed password for root from 203.0.113.66 port 52526 ssh2
+2026-12-25T11:03:14Z auth-server-01 sshd[21897]: Failed password for invalid user admin from 203.0.113.66 port 54452 ssh2
+2026-12-25T11:03:14Z bastion-01 sshd[34619]: Failed password for root from 203.0.113.66 port 52983 ssh2
+2026-12-25T11:03:14Z auth-server-01 sshd[52844]: Failed password for admin from 203.0.113.66 port 52991 ssh2
+2026-12-25T11:03:14Z bastion-01 sshd[45574]: Failed password for root from 203.0.113.66 port 48783 ssh2
+2026-12-25T11:03:14Z auth-server-01 sshd[20990]: Failed password for invalid user admin from 203.0.113.66 port 46405 ssh2
+2026-12-25T11:03:15Z bastion-01 sshd[50626]: Failed password for root from 203.0.113.66 port 46798 ssh2
+2026-12-25T11:03:15Z auth-server-01 sshd[55175]: Failed password for admin from 203.0.113.66 port 41900 ssh2
+2026-12-25T11:03:15Z bastion-01 sshd[50136]: Failed password for root from 203.0.113.66 port 44569 ssh2
