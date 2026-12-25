@@ -1,0 +1,68 @@
+flowchart LR
+  subgraph T1["Tier 1 — Multiple Log Sources"]
+    direction TB
+    S1["Linux / Windows Servers<br/>(Filebeat / Winlogbeat)"]
+    S2["Kubernetes / Microservices<br/>(Fluent Bit / Elastic Agent)"]
+    S3["Firewalls / IDS &amp; Cloud<br/>(Syslog / CloudTrail)"]
+  end
+
+  subgraph T2["Tier 2 — Decoupling &amp; Buffering"]
+    direction TB
+    K1["Apache Kafka Cluster<br/>Topic: sec-auth (partitioned)"]
+    K2["Topic: app-logs (partitioned)"]
+    K3["Topic: net-flow (partitioned)"]
+  end
+
+  subgraph T3["Tier 3 — Processing &amp; Routing"]
+    direction TB
+    LS1["Logstash Fleet Node 1..N<br/>(Horizontally Scaled)"]
+    LS2["Grok Parsing • GeoIP Enrichment<br/>PII Masking • Cluster Routing"]
+    LS1 --- LS2
+  end
+
+  subgraph T4["Tier 4 — Multi-Cluster Elasticsearch Storage"]
+    direction TB
+    subgraph CA["Cluster A: Prod Security (Region 1)"]
+      CA_M["3x Dedicated Masters"]
+      CA_ILM["Hot (SSD) → Warm → Cold (S3) ILM"]
+      CA_M --- CA_ILM
+    end
+    subgraph CB["Cluster B: App &amp; Compliance (Region 2)"]
+      CB_M["3x Dedicated Masters"]
+      CB_ILM["Hot → Warm → Cold ILM"]
+      CB_M --- CB_ILM
+    end
+    subgraph CC["Cluster C: Central Reporting &amp; DR"]
+      CC_X["Cross-Cluster Search (CCS)<br/>Cross-Cluster Replication (CCR)"]
+    end
+    CA -- "CCR / CCS" --> CC
+    CB -- "CCR / CCS" --> CC
+  end
+
+  subgraph T5["Tier 5 — Multi-User Access &amp; Security"]
+    direction TB
+    ALB["Reverse Proxy / ALB<br/>(TLS + SSO SAML / OIDC)"]
+    KB["HA Kibana Cluster<br/>RBAC • DLS / FLS"]
+    SP1["Space: SOC Analysts"]
+    SP2["Space: DevOps / SRE"]
+    SP3["Space: Read-Only Auditors"]
+    ALB --> KB
+    KB --> SP1
+    KB --> SP2
+    KB --> SP3
+  end
+
+  S1 --> K1
+  S2 --> K2
+  S3 --> K3
+
+  K1 --> LS1
+  K2 --> LS1
+  K3 --> LS1
+
+  LS1 -- "Security Events" --> CA
+  LS1 -- "App &amp; Audit Events" --> CB
+
+  CA --> ALB
+  CB --> ALB
+  CC --> ALB
